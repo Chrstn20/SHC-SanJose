@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Health Center | San Jose, Tarlac</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-area" style="display: flex; align-items: center; gap: 10px;">
+                <div class="logo-group" style="display: flex; align-items: center; gap: 6px;">
+                    <img src="images/sanjoselogo.png" alt="San Jose Tarlac LGU Logo" class="nav-logo" style="height: 40px; width: 40px; border-radius: 50%; object-fit: contain;">
+                    <img src="images/DOH_Logo.png" alt="Department of Health Logo" class="nav-logo" style="height: 40px; width: 40px; border-radius: 50%; object-fit: contain;">
+                    <img src="images/pfp.png" alt="Super Health Center Logo" class="nav-logo" style="height: 40px; width: 40px; border-radius: 50%; object-fit: cover;">
+                </div>
+                <span class="logo-text">San Jose <span class="accent-text">SHC</span></span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#requirements">Requirements</a></li>
+                <li><a href="#contact" class="nav-cta">Find Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section hero-animate">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="badge-container">
+                <span class="status-badge"><span class="pulse-dot"></span> Open Mon - Fri (8:00 AM - 5:00 PM)</span>
+            </div>
+            <h1>Super Health Center</h1>
+            <h2>Municipality of San Jose, Tarlac</h2>
+            <p class="hero-desc">Your official digitized public health portal. Real-time clinic schedules, service directories, and patient guidelines at your fingertips.</p>
+            <div class="hero-hotlines">
+                <p class="hotline-label">EMERGENCY HOTLINE</p>
+                <p class="hotline-number">MDRRMO San Jose</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section-container fade-in-section">
+        <div class="grid-2-skew">
+            <div class="about-text-column">
+                <span class="section-tag">Who We Are</span>
+                <h2 class="section-title left-align">Dedicated to the Health of Every San Josenians</h2>
+                <p class="about-paragraph">The Super Health Center of San Jose, Tarlac stands as a beacon of accessible, comprehensive, and advanced healthcare in our municipality. Built to bridge the gap between basic barangay health stations and major hospitals, our facility provides advanced medical diagnostics and specialized clinics directly to our local community.</p>
+                <p class="about-paragraph">Guided by compassion and public service, we work hand-in-hand with the Department of Health (DOH) and the Local Government Unit to ensure free or highly subsidized treatments, consultations, and maintenance medicines are easily available to all families.</p>
+                
+                <div class="about-highlights-grid">
+                    <div class="highlight-item">
+                        <span class="highlight-title">Inclusivity</span>
+                        <p>Serving all remote and local barangays equally.</p>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-title">Modern Care</span>
+                        <p>Equipped with specialized equipment and rotating clinics.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image-column">
+                <div class="modern-image-frame">
+                    <img src="images/background.jpg" alt="San Jose Super Health Center Building" class="about-frame-img">
+                </div>
+            </div>
+        </div>
+
+        <div class="mvg-container" style="margin-top: 50px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+            <div class="mvg-card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid var(--primary-green, #118000);">
+                <span style="display: inline-block; background: #e6f7e5; color: var(--primary-green, #118000); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px;">Mission</span>
+                <p style="font-size: 0.95rem; line-height: 1.6; color: #334155; font-weight: 500; margin: 0;">To guarantee, safeguard, promote and deliver sustainable health services to all San Josenians especially the poor and the vulnerable that will require more assistance.</p>
+            </div>
+            
+            <div class="mvg-card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid var(--primary-green, #118000);">
+                <span style="display: inline-block; background: #e6f7e5; color: var(--primary-green, #118000); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px;">Vision</span>
+                <p style="font-size: 0.95rem; line-height: 1.6; color: #334155; font-weight: 500; margin: 0;">San Jose Super Health Center is envisioned to promote and deliver basic health services to all San Josenians.</p>
+            </div>
+
+            <div class="mvg-card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid var(--primary-green, #118000);">
+                <span style="display: inline-block; background: #e6f7e5; color: var(--primary-green, #118000); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px;">Goal</span>
+                <p style="font-size: 0.95rem; line-height: 1.6; color: #334155; font-weight: 500; margin: 0;">To provide accessible, sustainable, and quality health services to all residents of San Jose, with special focus on the poor and vulnerable populations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-container alternate-bg fade-in-section">
+        <div class="section-header">
+            <span class="section-tag">Capabilities</span>
+            <h2 class="section-title">Our Medical Services</h2>
+            <p class="section-subtitle">Official directory of institutional treatments, tests, and clinical guidelines.</p>
+        </div>
+
+        <div class="grid-4-equal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-bottom: 40px;">
+            <div class="modern-card">
+                <div class="card-icon-wrapper" style="display: flex; align-items: center; justify-content: center; height: 60px;">
+                    <img src="images/stetoscope.png" alt="Primary Care" style="height: 42px; width: 42px; object-fit: contain;">
+                </div>
+                <h3>Primary Care</h3>
+                <p>General check-ups, diagnostics, and routine consultations.</p>
+            </div>
+            <div class="modern-card">
+                <div class="card-icon-wrapper" style="display: flex; align-items: center; justify-content: center; height: 60px;">
+                    <img src="images/band-aid.png" alt="Maternal & Child Health" style="height: 42px; width: 42px; object-fit: contain;">
+                </div>
+                <h3>Maternal & Child</h3>
+                <p>Comprehensive prenatal care and immunizations.</p>
+            </div>
+            <div class="modern-card">
+                <div class="card-icon-wrapper" style="display: flex; align-items: center; justify-content: center; height: 60px;">
+                    <img src="images/test-tube.png" alt="Diagnostic Unit" style="height: 42px; width: 42px; object-fit: contain;">
+                </div>
+                <h3>Laboratory</h3>
+                <p>Blood testing, urinalysis, and quick public screenings.</p>
+            </div>
+            <div class="modern-card">
+                <div class="card-icon-wrapper" style="display: flex; align-items: center; justify-content: center; height: 60px;">
+                    <img src="images/drug.png" alt="Pharmacy" style="height: 42px; width: 42px; object-fit: contain;">
+                </div>
+                <h3>Pharmacy</h3>
+                <p>Standard medicine dispensing and support.</p>
+            </div>
+        </div>
+
+        <div class="services-detailed-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px;">
+            
+            <div style="background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 4px solid #118000;">
+                <h3 style="color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px; font-size: 1.25rem;">General Health Services</h3>
+                <ul style="list-style-type: none; padding: 0; margin: 0; line-height: 2;">
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Out-Patient Clinic</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Maternal and Child Health Care Services</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Adolescent and Reproductive Health Services</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Family Planning Services</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Hypertension and Diabetes Care</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Breast Examination</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Visual Inspection with Acetic Acid (VIA) for Cervical Cancer Screening</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Mental Health Services</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Minor Surgical Procedures</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Tuberculosis (TB) Services</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ HIV Screening</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Immunization Services</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Sanitary Inspection</li>
+                    <li style="border-bottom: 1px dashed #f1f5f9; padding: 4px 0;">✓ Pharmacy Services</li>
+                </ul>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 24px;">
+                
+                <div style="background: #ffffff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 4px solid #118000;">
+                    <h3 style="color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px; font-size: 1.25rem;">Laboratory Services</h3>
+                    <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid #cbd5e1; color: #475569;">
+                                <th style="padding: 6px 0;">TEST</th>
+                                <th style="padding: 6px 0; text-align: right;">BAYAD (PHP)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Complete Blood Count (CBC) with Platelet Count</td><td style="padding: 8px 0; text-align: right; font-weight: 600;">P 70.00</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Blood Typing</td><td style="padding: 8px 0; text-align: right; font-weight: 600;">P 50.00</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Urinalysis</td><td style="padding: 8px 0; text-align: right; font-weight: 600;">P 50.00</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Fecalysis</td><td style="padding: 8px 0; text-align: right; font-weight: 600;">P 50.00</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Pregnancy Test</td><td style="padding: 8px 0; text-align: right; font-weight: 600;">P 50.00</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Malaria Rapid Diagnostic Test (RDT)</td><td style="padding: 8px 0; text-align: right; color: #118000; font-weight: 700;">LIBRE</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Dengue NS1</td><td style="padding: 8px 0; text-align: right; color: #118000; font-weight: 700;">LIBRE</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">HBsAg</td><td style="padding: 8px 0; text-align: right; color: #118000; font-weight: 700;">LIBRE</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">Anti-Treponema Pallidum (Syphilis Testing)</td><td style="padding: 8px 0; text-align: right; color: #118000; font-weight: 700;">LIBRE</td></tr>
+                            <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 8px 0;">HIV Screening</td><td style="padding: 8px 0; text-align: right; color: #118000; font-weight: 700;">LIBRE</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="background: #ffffff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 4px solid #118000;">
+                    <h3 style="color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 12px; font-size: 1.25rem;">Sanitation Services</h3>
+                    <ul style="list-style-type: none; padding: 0; margin: 0 0 20px 0; line-height: 1.8;">
+                        <li>✓ Water Sampling</li>
+                        <li>✓ Issuance of Sanitary Permit</li>
+                        <li>✓ Issuance of Health Certificate</li>
+                    </ul>
+
+                    <h3 style="color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 12px; font-size: 1.25rem;">Administrative</h3>
+                    <div style="display: flex; justify-content: space-between; align-items: center; font-weight: 600;">
+                        <span>Medical Certificate</span>
+                        <span style="color: #0f172a;">P 110.00</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="section-container fade-in-section">
+        <div class="section-header">
+            <span class="section-tag">Operations</span>
+            <h2 class="section-title">Service Hours & Availability</h2>
+            <p class="section-subtitle">Ang lahat ng serbisyo ay ibinibigay mula Lunes hanggang Biyernes, ika-8:00 ng umaga hanggang ika-5:00 ng hapon.</p>
+        </div>
+        
+        <div class="full-width-schedule">
+            <div class="schedule-block main-schedule">
+                <div class="schedule-block-header">
+                    <span class="schedule-clock">🕒</span>
+                    <div>
+                        <h3>Weekly Operating Hours</h3>
+                        <p class="days-badge" style="background: var(--primary-green, #118000); color: #fff; padding: 4px 12px; border-radius: 4px; display: inline-block; font-weight: 600; margin-top: 4px;">Monday to Friday | 8:00 AM – 5:00 PM</p>
+                    </div>
+                </div>
+                <p class="schedule-block-desc" style="margin-top: 15px;">Our standard clinical departments run concurrently throughout these times. Patients are welcome to visit during weekdays for:</p>
+                
+                <div class="grid-2-equal gap-inside" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px;">
+                    <ul class="schedule-service-list" style="line-height: 1.8;">
+                        <li>Primary Medical Consultations & Outpatient Care</li>
+                        <li>Maternal, Prenatal, and Postnatal Monitoring</li>
+                        <li>Well-Baby Care & Scheduled Immunizations</li>
+                    </ul>
+                    <ul class="schedule-service-list" style="line-height: 1.8;">
+                        <li>Telemedicine Diagnostics & Virtual Check-ups</li>
+                        <li>Laboratory Testing and Public Health Screenings</li>
+                        <li>Public Pharmacy Distribution & Medicine Dispensing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="requirements" class="section-container alternate-bg fade-in-section">
+        <div class="section-header">
+            <span class="section-tag">Preparation</span>
+            <h2 class="section-title">Patient Guidelines</h2>
+            <p class="section-subtitle">Save time by prepping your physical documentation before dropping by the facility.</p>
+        </div>
+        <div class="grid-2">
+            <div class="list-card">
+                <div class="list-header">
+                    <span class="list-icon">📇</span>
+                    <h3>Standard Requirements</h3>
+                </div>
+                <ul>
+                    <li>Valid ID matching your San Jose, Tarlac residential address</li>
+                    <li>PhilHealth ID / Member Data Record (MDR) copy</li>
+                    <li>Any old prescriptions or historical medical files</li>
+                </ul>
+            </div>
+            <div class="list-card preferred">
+                <div class="list-header">
+                    <span class="list-icon">Government</span>
+                    <h3>Subsidized/Indigent Care</h3>
+                </div>
+                <ul>
+                    <li>Updated Barangay Certificate of Indigency</li>
+                    <li>PhilHealth Konsulta Program registration assigned to San Jose SHC</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer-section">
+        <div class="footer-container" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; padding: 40px 0;">
+            <div class="footer-info" style="flex: 1; min-width: 300px;">
+                <h3 class="footer-brand" style="margin-bottom: 15px; font-size: 1.5rem;">San Jose SHC</h3>
+                <p class="footer-address" style="margin-bottom: 10px; line-height: 1.5;">📍 Lawacamulag, San Jose, Tarlac<br><span class="landmark-text" style="font-size: 0.85rem; color: #64748b;">(at the back of San Jose Public Market)</span></p>
+                <p class="footer-hours" style="margin-bottom: 15px; font-weight: 500;">🕒 Monday to Friday | 8:00 AM – 5:00 PM</p>
+                
+                <div class="footer-contacts" style="margin-bottom: 20px; border-top: 1px solid #e2e8f0; padding-top: 15px;">
+                    <p style="margin: 4px 0; font-size: 0.95rem;">📞 <strong>Phone:</strong> <a href="tel:09707951104" style="color: inherit; text-decoration: none;">0970-795-1104</a></p>
+                    <p style="margin: 4px 0; font-size: 0.95rem;">✉️ <strong>Email:</strong> <a href="mailto:sanjoserhu1@gmail.com" style="color: var(--primary-green, #118000); text-decoration: underline;">sanjoserhu1@gmail.com</a></p>
+                </div>
+
+                <div class="social-notice" style="font-size: 0.9rem; color: #475569;">
+                    <p>For immediate updates, real-time announcements, and dynamic notices, follow our official Facebook page: <a href="https://www.facebook.com/profile.php?id=61577369394438" target="_blank" rel="noopener" class="footer-link" style="color: var(--primary-green, #118000); font-weight: 600;">Super Health Center San Jose Tarlac</a>.</p>
+                </div>
+            </div>
+            <div class="footer-map-container" style="flex: 1; min-width: 300px; height: 250px;">
+                <div class="map-embed-wrapper" style="width: 100%; height: 100%; border-radius: 8px; overflow: hidden; border: 1px solid #e2e8f0;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1260.782165643573!2d120.46821389260366!3d15.500802723881897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3396b90012835403%3A0x7e7fa791ad7eeadc!2sSAN%20JOSE%20SUPER%20HEALTH%20CENTER!5e1!3m2!1sen!2sph!4v1781756436214!5m2!1sen!2sph" width="100%" height="100%" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center; padding-top: 20px; border-top: 1px solid #e2e8f0;">
+            <p>© 2026 Local Government Unit of San Jose, Tarlac. Digitized Public Health Portal.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            navToggle.classList.toggle('open');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                navToggle.classList.remove('open');
+            });
+        });
+
+        const observerOptions = {
+            root: null,
+            threshold: 0.1,
+            rootMargin: "0px 0px -40px 0px"
+        };
+
+        const sectionObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-section').forEach(section => {
+            sectionObserver.observe(section);
+        });
+    </script>
+</body>
+</html>
